@@ -1,5 +1,6 @@
-* Home
-* Class Structure
+
+* ## Home
+* ## Class Structure
     * rmidi 
     * dataset
         * NoteSequence
